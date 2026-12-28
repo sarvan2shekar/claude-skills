@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Skills: FAST-DS 2026 and ITR-2</title>
+<style>
+  :root { --bg:#fafafa; --fg:#1b1b1f; --muted:#5b5b66; --card:#fff; --line:#e3e3e8; --accent:#2351d8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#ececf1; --muted:#a0a0ad; --card:#1f1f25; --line:#32323b; --accent:#7ea2ff; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  p.sub { color:var(--muted); margin:0 0 24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin:14px 0; }
+  .card h2 { font-size:1.1rem; margin:0 0 6px; }
+  .card p { margin:6px 0; }
+  a.btn { display:inline-block; margin-top:8px; padding:8px 14px; border-radius:8px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; }
+  code { background:var(--line); padding:1px 6px; border-radius:5px; font-size:.92em; }
+  ul { padding-left:20px; }
+  .note { color:var(--muted); font-size:.92rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Claude Skills: FAST-DS 2026 and ITR-2</h1>
+  <p class="sub">Claude Code skills for India income tax: FAST-DS 2026 Form 1, and the ITR-2 with Schedule FA.</p>
+
+  <div class="card">
+    <h2>itr-fads bundle (any employer or broker)</h2>
+    <p>Contains <code>itr-fads</code> (FAST-DS 2026 Form 1) and <code>itr2-filing</code> (ITR-2, Schedule FA, foreign tax credit).</p>
+    <a class="btn" href="itr-fads.zip" download>Download itr-fads.zip</a>
+  </div>
+
+  <div class="card">
+    <h2>itr-fads-paypal bundle (PayPal India employees)</h2>
+    <p>Contains <code>itr-fads-paypal</code> (FAST-DS 2026 Form 1 for PayPal ESPP/RSU/PSU) and <code>itr2-paypal</code> (ITR-2 for PayPal India employees).</p>
+    <a class="btn" href="itr-fads-paypal.zip" download>Download itr-fads-paypal.zip</a>
+  </div>
+
+  <div class="card">
+    <h2>Install</h2>
+    <ul>
+      <li>Unzip into <code>~/.claude/skills/</code>.</li>
+      <li>In Claude Code, run <code>/itr-fads</code>, <code>/itr-fads-paypal</code>, <code>/itr2-filing</code> or <code>/itr2-paypal</code>.</li>
+      <li>FAST-DS filing deadline: <strong>31 Dec 2026</strong>.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Before you use them</h2>
+    <ul>
+      <li>This is not tax advice. Have your CA confirm the open points before you e-verify.</li>
+      <li>The FAST-DS skill is built from one real filing. The sold-shares, dividends and capital-gains part follows a CA's video example, is not official, and is untested.</li>
+      <li>You log in to the e-Filing portal and you e-verify. The skills never submit for you.</li>
+    </ul>
+  </div>
+
+  <p class="note">Author: Saravan Sekar Thillai.</p>
+</main>
+</body>
+</html>
