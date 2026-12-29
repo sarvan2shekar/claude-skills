@@ -20,6 +20,7 @@
   code { background:var(--line); padding:1px 6px; border-radius:5px; font-size:.92em; }
   ul { padding-left:20px; }
   .note { color:var(--muted); font-size:.92rem; }
+  details { margin:6px 0; } summary { cursor:pointer; font-weight:600; } details ul { margin:6px 0 10px; }
 </style>
 </head>
 <body>
@@ -28,13 +29,13 @@
   <p class="sub">Claude Code skills for India income tax: FAST-DS 2026 Form 1, and the ITR-2 with Schedule FA.</p>
 
   <div class="card">
-    <h2>itr-fads bundle (any employer or broker)</h2>
+    <h2>itr-fads bundle (any employer or broker) <span class="note">v1.3, 29 Dec 2026</span></h2>
     <p>Contains <code>itr-fads</code> (FAST-DS 2026 Form 1) and <code>itr2-filing</code> (ITR-2, Schedule FA, foreign tax credit).</p>
     <a class="btn" href="itr-fads.zip" download>Download itr-fads.zip</a>
   </div>
 
   <div class="card">
-    <h2>itr-fads-paypal bundle (PayPal India employees)</h2>
+    <h2>itr-fads-paypal bundle (PayPal India employees) <span class="note">v1.5, 29 Dec 2026</span></h2>
     <p>Contains <code>itr-fads-paypal</code> (FAST-DS 2026 Form 1 for PayPal ESPP/RSU/PSU) and <code>itr2-paypal</code> (ITR-2 for PayPal India employees).</p>
     <a class="btn" href="itr-fads-paypal.zip" download>Download itr-fads-paypal.zip</a>
   </div>
@@ -55,6 +56,49 @@
       <li>The FAST-DS skill is built from one real filing. The sold-shares, dividends and capital-gains part follows a CA's video example, is not official, and is untested.</li>
       <li>You log in to the e-Filing portal and you e-verify. The skills never submit for you.</li>
     </ul>
+  </div>
+
+  <div class="card">
+    <h2>Release notes: itr-fads</h2>
+    <details open><summary>v1.3 (29 Dec 2026)</summary><ul>
+      <li>New section "After Form 1": check Form 2 against Form 1, work out the payment deadline from the order date, interest and void rules, ITNS 289, Form 3 and Form 4.</li>
+    </ul></details>
+    <details><summary>v1.2 (28 Dec 2026)</summary><ul>
+      <li>The Rs 20 lakh proviso to Black Money Act Sections 42 and 43 covers any asset other than immovable property (shares included), not only bank accounts.</li>
+      <li>Q93: an asset omitted over several years is entered once in Form 1. Q82/Q83: one flat Rs 1 lakh covers all assets and all years up to Rs 5 crore.</li>
+      <li>Q68 is a latest-year example only. Q3 is just the last date; the "return furnished before the scheme" ground is Q9(b).</li>
+      <li>ITAT Mumbai Special Bench (Vinil Venugopal, 14 Oct 2025): "may" in Section 43 is directory, so the Rs 10 lakh penalty is discretionary. A litigation defence only.</li>
+      <li>Immunity comes only with Form 4. Added a method note: verify claims from primary sources, not from an AI chat answer.</li>
+    </ul></details>
+    <details><summary>v1.1 (28 Dec 2026)</summary><ul>
+      <li>Checked against the official Supplementary FAQs (Q51-Q93): Q55 rate (RBI rate of 30 Mar 2026 when none is published for 31 Mar), Q52, Q67, Q71, Q73.</li>
+      <li>Category naming fixed: the FAQs call the flat-fee category B and the undisclosed-income category A.</li>
+    </ul></details>
+    <details><summary>v1.0 (23 Dec 2026)</summary><ul>
+      <li>First generic version, any employer or broker, built from a real filing. RBI reference rate for all values, lots from the first purchase, portal and DevTools mechanics, known bugs.</li>
+    </ul></details>
+  </div>
+
+  <div class="card">
+    <h2>Release notes: itr-fads-paypal</h2>
+    <details open><summary>v1.5 (29 Dec 2026)</summary><ul>
+      <li>New section "After Form 1": Form 2 checks, payment deadline, interest and void rules, ITNS 289, Form 3 and Form 4.</li>
+    </ul></details>
+    <details><summary>v1.4 (28 Dec 2026)</summary><ul>
+      <li>Same verified findings as itr-fads v1.2: the Section 42/43 proviso, Q93, Q82/Q83, Q68 scope, Q3 vs Q9(b), the ITAT ruling and the Form 4 timing.</li>
+    </ul></details>
+    <details><summary>v1.3 (28 Dec 2026)</summary><ul>
+      <li>Checked against the official Supplementary FAQs (Q51-Q93), as itr-fads v1.1.</li>
+    </ul></details>
+    <details><summary>v1.2 (23 Dec 2026)</summary><ul>
+      <li>From re-entering the corrected lots: panel fields (vii), (viii), (ix), Part C and D must be re-saved after changes, the intermittent "Invalid Number" bug, DevTools gotchas, the RBI archive lookup.</li>
+    </ul></details>
+    <details><summary>v1.1 (23 Dec 2026)</summary><ul>
+      <li>Reviewer feedback: RBI reference rate instead of SBI TT BUY, lots from the first purchase, sold-shares and dividends section, section range 130-144, 20% variance rule.</li>
+    </ul></details>
+    <details><summary>v1.0 (21 Dec 2026)</summary><ul>
+      <li>First version, from filing Form 1 for a PayPal India employee with ESPP/RSU/PSU lots at E*Trade.</li>
+    </ul></details>
   </div>
 
   <p class="note">Author: Saravan Sekar Thillai.</p>
