@@ -35,7 +35,7 @@
   </div>
 
   <div class="card">
-    <h2>itr-fads-paypal bundle (PayPal India employees) <span class="note">v1.6, 29 Dec 2026</span></h2>
+    <h2>itr-fads-paypal bundle (PayPal India employees) <span class="note">v1.7, 29 Dec 2026</span></h2>
     <p>Contains <code>itr-fads-paypal</code> (FAST-DS 2026 Form 1 for PayPal ESPP/RSU/PSU) and <code>itr2-paypal</code> (ITR-2 for PayPal India employees).</p>
     <a class="btn" href="itr-fads-paypal.zip" download>Download itr-fads-paypal.zip</a>
   </div>
@@ -84,7 +84,13 @@
 
   <div class="card">
     <h2>Release notes: itr-fads-paypal</h2>
-    <details open><summary>v1.6 (29 Dec 2026)</summary><ul>
+    <details open><summary>v1.7 (29 Dec 2026, contributor Sathiya Bhama)</summary><ul>
+      <li>From a second real filing taken to e-verification: saved drafts can silently lose rows, so re-read the annexure count and aggregate on every fresh login and re-save Part C and D; new "Verify the draft before e-verifying" checklist and portal navigation.</li>
+      <li>Revised-return deadline corrected: AY2026-27 is free to 31 Dec 2026, then Rs 1,000 or Rs 5,000 to 31 Mar 2027.</li>
+      <li>New section on dividends before 31 Mar 2026: revised ITR-2 with Form 67 versus Form 1 Category 1, the open Schedule FA overlap question, and the cash-balance check for Annexure A1.</li>
+      <li>Nothing is payable on filing Form 1; tool fallbacks (WebSearch/WebFetch blocked, E*Trade download blocks, long scripts).</li>
+    </ul></details>
+    <details><summary>v1.6 (29 Dec 2026)</summary><ul>
       <li>Dividends: 25% treaty cap for an individual (Article 10(2)(b), India-US treaty) and the Form 67 due date, as in itr-fads v1.4.</li>
     </ul></details>
     <details><summary>v1.5 (29 Dec 2026)</summary><ul>
@@ -107,7 +113,7 @@
     </ul></details>
   </div>
 
-  <p class="note">Author: Saravan Sekar Thillai.</p>
+  <p class="note">Author: Saravan Sekar Thillai. itr-fads-paypal v1.7 contributor: Sathiya Bhama.</p>
 </main>
 </body>
 </html>
